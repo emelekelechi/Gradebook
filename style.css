@@ -1,0 +1,80 @@
+*{
+	box-sizing: border-box;
+}
+
+body{
+	background-color: white;
+  font-family: arial;
+}
+/* Style for destop view */
+.gradebook{
+  margin-left: 30%;
+  width: 35%;
+  margin-top: 5%;
+  padding: 8px;
+  background-color: white;
+  box-shadow: 0 4px 8px 0 grey;
+}
+table, th, td{
+  width: 100%;
+  border: 1.5px solid black;
+  border-collapse: collapse;
+}
+td, th{
+  padding-left: 20px;
+}
+h1{
+  text-shadow: 2px 2px red;
+}
+p{
+  font-weight: bolder;
+}
+h1, p{
+  text-align: center;
+}
+#f_row{
+  background-color: rgb(245, 240, 240);
+}
+table{
+  height: 250px;
+}
+#t_head{
+  text-align: left;
+  padding-left: 4px;
+}
+
+
+/* For Tablet*/
+@media (min-width: 768px) and (max-width: 1024px) {
+.gradebook{
+  margin-left: 10%;
+  width: 70%;
+  margin-top: 5%;
+  padding: 8px;
+  background-color: white;
+  box-shadow: 0 4px 8px 0 grey;
+}
+
+}
+/* for mobile devices*/
+@media (max-width: 767px){
+  .gradebook{
+  margin-left: 2%;
+  width: 95%;
+  margin-top: 5%;
+  padding: 8px;
+  background-color: white;
+  box-shadow: 0 4px 8px 0 grey;
+  }
+  td, th{
+  padding-left: 10px;
+}
+h1{
+  font-size: 24px;
+}
+p{
+  font-size: 16px;
+  text-shadow: 1px 1px grey;
+}
+
+}
